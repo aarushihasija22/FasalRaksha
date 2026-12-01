@@ -1,0 +1,43 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="t1" cx="35%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#FF5252"/>
+      <stop offset="70%" stop-color="#D32F2F"/>
+      <stop offset="100%" stop-color="#B71C1C"/>
+    </radialGradient>
+    <radialGradient id="t2" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#FF7043"/>
+      <stop offset="75%" stop-color="#E64A19"/>
+      <stop offset="100%" stop-color="#BF360C"/>
+    </radialGradient>
+    <linearGradient id="basket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7CCC8"/>
+      <stop offset="100%" stop-color="#8D6E63"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F5F5DC"/>
+  <!-- Basket -->
+  <ellipse cx="200" cy="230" rx="170" ry="50" fill="url(#basket)" stroke="#5D4037" stroke-width="4"/>
+  <!-- Healthy Tomatoes -->
+  <!-- Tomato Left -->
+  <circle cx="130" cy="180" r="65" fill="url(#t1)"/>
+  <ellipse cx="110" cy="155" rx="18" ry="8" fill="#FFF" opacity="0.4" transform="rotate(-30 110 155)"/>
+  <!-- Stem Left -->
+  <path d="M130 120 C125 110 115 115 110 108 M130 120 C135 110 145 112 150 106 M130 120 L130 105" stroke="#2E7D32" stroke-width="5" stroke-linecap="round" fill="none"/>
+  
+  <!-- Tomato Right -->
+  <circle cx="270" cy="180" r="62" fill="url(#t2)"/>
+  <ellipse cx="250" cy="155" rx="16" ry="7" fill="#FFF" opacity="0.35" transform="rotate(-25 250 155)"/>
+  <!-- Stem Right -->
+  <path d="M270 125 C265 115 255 118 250 112 M270 125 C275 115 285 116 290 110 M270 125 L270 110" stroke="#2E7D32" stroke-width="5" stroke-linecap="round" fill="none"/>
+  
+  <!-- Center Main Tomato -->
+  <circle cx="200" cy="165" r="75" fill="url(#t1)"/>
+  <ellipse cx="175" cy="135" rx="22" ry="10" fill="#FFF" opacity="0.45" transform="rotate(-30 175 135)"/>
+  <!-- Center Stem -->
+  <path d="M200 95 L200 80 M200 95 C190 85 178 90 172 82 M200 95 C210 85 222 88 228 80 M200 95 C195 105 185 108 180 112 M200 95 C205 105 215 108 220 112" stroke="#1B5E20" stroke-width="6" stroke-linecap="round" fill="none"/>
+  
+  <!-- Freshness Stamp -->
+  <rect x="20" y="20" width="130" height="32" rx="8" fill="#2E7D32"/>
+  <text x="85" y="42" fill="#FFFFFF" font-size="14" font-weight="bold" font-family="sans-serif" text-anchor="middle">✓ Grade A Healthy</text>
+</svg>

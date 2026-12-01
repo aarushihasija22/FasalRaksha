@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="pot1" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#D7CCC8"/>
+      <stop offset="60%" stop-color="#BCAAA4"/>
+      <stop offset="100%" stop-color="#8D6E63"/>
+    </radialGradient>
+    <radialGradient id="pot2" cx="30%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#EFEBE9"/>
+      <stop offset="60%" stop-color="#D7CCC8"/>
+      <stop offset="100%" stop-color="#A1887F"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F5F0EB"/>
+  <!-- Jute sack base -->
+  <path d="M60 160 C60 260 90 280 200 280 C310 280 340 260 340 160 C340 130 310 120 200 120 C90 120 60 130 60 160 Z" fill="#A1887F" stroke="#5D4037" stroke-width="4"/>
+  <!-- Potatoes overflowing -->
+  <!-- Potato 1 -->
+  <ellipse cx="140" cy="140" rx="55" ry="40" fill="url(#pot1)" transform="rotate(-15 140 140)"/>
+  <circle cx="120" cy="130" r="2" fill="#5D4037"/>
+  <circle cx="150" cy="150" r="2.5" fill="#5D4037"/>
+  <circle cx="130" cy="155" r="2" fill="#5D4037"/>
+
+  <!-- Potato 2 -->
+  <ellipse cx="260" cy="145" rx="50" ry="38" fill="url(#pot2)" transform="rotate(20 260 145)"/>
+  <circle cx="250" cy="135" r="2" fill="#5D4037"/>
+  <circle cx="275" cy="155" r="2.5" fill="#5D4037"/>
+
+  <!-- Center Potato -->
+  <ellipse cx="200" cy="115" rx="65" ry="48" fill="url(#pot1)" transform="rotate(5 200 115)"/>
+  <circle cx="180" cy="100" r="2.5" fill="#5D4037"/>
+  <circle cx="220" cy="110" r="2" fill="#5D4037"/>
+  <circle cx="195" cy="130" r="3" fill="#5D4037"/>
+
+  <!-- Cured Batch Stamp -->
+  <rect x="20" y="20" width="140" height="32" rx="8" fill="#15803D"/>
+  <text x="90" y="42" fill="#FFFFFF" font-size="13" font-weight="bold" font-family="sans-serif" text-anchor="middle">✓ Cured Potato Batch</text>
+</svg>
